@@ -6,24 +6,22 @@ msgstr ""
 "Language-Team: AgeRail <hello@agerail.com>\n"
 "Last-Translator: AgeRail <hello@agerail.com>\n"
 "MIME-Version: 1.0\n"
-"PO-Revision-Date: 2026-12-18T16:48:14+00:00\n"
+"PO-Revision-Date: 2026-12-21T18:52:54+00:00\n"
 "POT-Creation-Date: 2026-12-04T08:41:44+00:00\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"Project-Id-Version: AgeRail Age Check 1.0.1\n"
+"Project-Id-Version: AgeRail Age Check 1.0.2\n"
 "Report-Msgid-Bugs-To: hello@agerail.com\n"
 "X-Domain: agerail-age-check\n"
 
 #. Plugin Name of the plugin
 #: agerail-age-check.php:3
-#: includes/class-agerail-age-check-admin.php:26
-#: includes/class-agerail-age-check-admin.php:270
-msgid "AgeRail Age Check"
-msgstr "AgeRail Age Check"
+msgid "AgeRail Age Check - Age Verification & Age Gate"
+msgstr "AgeRail Age Check - Vérification d’âge et contrôle d’âge"
 
 #. Description of the plugin
 #: agerail-age-check.php:4
-msgid "Asks visitors to pass an AgeRail age check before they enter your site or buy age-restricted products."
-msgstr "Demande aux visiteurs de réussir un contrôle de l’âge AgeRail avant d’entrer sur votre site ou d’acheter des produits soumis à une limite d’âge."
+msgid "Age verification & age gate for WordPress and WooCommerce. 1,000 free checks/month, no subscription. Check 18+/21+ at site entry or checkout."
+msgstr "Vérification et contrôle de l’âge pour WordPress et WooCommerce. 1 000 contrôles gratuits/mois, sans abonnement. Contrôle 18+/21+ à l’entrée ou au paiement."
 
 #. Author of the plugin
 #: agerail-age-check.php:8
@@ -34,6 +32,11 @@ msgstr "AgeRail"
 #: agerail-age-check.php:9
 msgid "https://agerail.com"
 msgstr "https://agerail.com"
+
+#: includes/class-agerail-age-check-admin.php:26
+#: includes/class-agerail-age-check-admin.php:270
+msgid "AgeRail Age Check"
+msgstr "AgeRail Age Check"
 
 #: includes/class-agerail-age-check-admin.php:26
 #: includes/class-agerail-age-check-check.php:201

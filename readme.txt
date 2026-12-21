@@ -1,40 +1,56 @@
-=== AgeRail Age Check ===
-Tags: age verification, age check, age gate, woocommerce, checkout
+=== AgeRail Age Check - Age Verification & Age Gate ===
+Contributors: agerail
+Tags: age verification, age check, age gate, age restriction, woocommerce
 Requires at least: 6.7
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 
-Asks visitors to pass an AgeRail age check before they enter your site or buy age-restricted products.
+Age verification & age gate for WordPress and WooCommerce. 1,000 free checks/month, no subscription. Check 18+/21+ at site entry or checkout.
 
 == Description ==
 
-AgeRail Age Check asks a visitor to pass an AgeRail age check, either before they see any page of your site or at checkout for the products you mark.
+AgeRail Age Check adds real age verification and age assurance to WordPress and WooCommerce, starting with **1,000 free checks every month** and no monthly subscription. Instead of a simple yes/no popup or self-declared birthday box that anyone can click past, visitors complete an AgeRail age check before entering your site or buying age-restricted products.
 
-You choose where the check sits:
+Built for sites that need reliable age restriction for 16+, 18+, 21+, or any custom minimum age (13 to 99), including alcohol, wine, spirits, vape, e-cigarette, tobacco, cannabis, CBD, and adult content sites.
 
-* **When someone enters my site.** Every visitor confirms their age before any page is shown. This works on any WordPress site.
-* **At checkout, for age-restricted products.** Only shoppers who buy a product you mark confirm their age, just before they pay. This needs WooCommerce 9.9 or newer.
+= Pricing =
 
-Setup is one page under Settings, Age check, with four steps and no code:
+* **1,000 free live checks every month.** Unused free checks do not roll over to the next month.
+* **Free test mode.** Test the full site-entry or checkout flow in test mode at no cost.
+* **No subscription or contract.** Pay only if you go past 1,000 live checks in a month, with prepaid credits starting from €10 (from €0.05 per completed check; see https://agerail.com/#pricing for current details, optional extra-step rates and volume pricing).
 
-1. Connect your site to AgeRail. You sign in to AgeRail, or create a free account, and come straight back. There is no key to copy.
-2. Choose where to check and the minimum age.
-3. Try it yourself in test mode. Only you and other managers of the site see the check, and test checks are free.
+= Choose where the age gate sits =
+
+* **At site entry (any WordPress site).** Every visitor verifies their age before any page or post is shown. Choose public pages that stay open without a check, and keep verified search crawlers allowed so search indexing is not blocked.
+* **At WooCommerce checkout (WooCommerce 9.9+).** Anyone can browse your site, and only shoppers buying marked age-restricted products or categories pass an age check just before payment. Works with both block checkout and classic checkout.
+
+= Key features =
+
+* **Fast, no-code setup.** Four guided steps under Settings, Age check, with no keys to copy.
+* **Free test mode.** Try the full age verification flow yourself before going live; only site managers see it, and test checks are free.
+* **Flexible minimum age (13 to 99).** Set 16+, 18+, 21+, or another age for your site and override per WooCommerce product or category (mixed carts use the highest age).
+* **Product and category rules.** Check all products or mark individual WooCommerce products and categories as age-restricted or exempt.
+* **Fast-pay protection.** Blocks checkout orders from supported express buttons (Stripe, WooPayments, PayPal) unless verified, with an option to hide those buttons until passed.
+* **Order records.** Records whether each age-restricted WooCommerce order passed age verification and flags unchecked orders.
+* **Page-cache friendly.** Keeps gated pages uncached and clears WP Super Cache, W3 Total Cache, WP Rocket, LiteSpeed Cache, and WP Fastest Cache automatically.
+* **Built-in languages.** Settings and visitor screens in English, German, Spanish, and French.
+* **EU-hosted and privacy-minded.** Processed in the European Union. Visitors need no account, your site sends nothing about the visitor to AgeRail, and ready-to-use text sits under Settings, Privacy.
+
+= Setup in four steps =
+
+1. Connect your site to AgeRail. Sign in to AgeRail, or create a free account, and return automatically. No manual key setup needed.
+2. Choose where to verify age (site entry or WooCommerce checkout) and set your minimum age.
+3. Test the age gate yourself in free test mode.
 4. Go live.
 
-Each order with age-restricted products records whether its buyer passed the age check. The plugin also tells you when orders came in without one.
-
-The settings and every page a visitor sees are in English, German, Spanish and French.
-
-You need an AgeRail account. Each live check uses one of your free checks or your AgeRail balance.
+You need an AgeRail account. Live age verifications use your 1,000 monthly free checks or your AgeRail prepaid balance.
 
 == Installation ==
 
-1. In your WordPress admin, go to Plugins, Add New Plugin, and press Upload Plugin.
-2. Choose agerail-age-check.zip, press Install Now, then Activate Plugin.
-3. Go to Settings, Age check, and follow the four steps.
+1. In your WordPress admin, go to Plugins, Add New Plugin, search for AgeRail Age Check, and press Install Now, then Activate.
+2. Go to Settings, Age check, and follow the four setup steps.
 
 Both of your site addresses under Settings, General must start with https. They must also be fixed addresses, not taken from each visitor's request, as most hosts already set them.
 
@@ -44,9 +60,25 @@ Both of your site addresses under Settings, General must start with https. They 
 
 Go to Settings, Age check. While the check is live, press "Switch off", or "Back to test mode", where only you and other managers see it. You can also deactivate the plugin under Plugins. Your settings stay until you delete the plugin.
 
-= Where should the check sit? =
+= How much does AgeRail cost? =
 
-At site entry, every visitor confirms their age before any page is shown. Choose this when the pages themselves are for adults only. At checkout, only shoppers who buy an age-restricted product confirm their age, just before they pay. Choose this when anyone may look and only buying is restricted. Which one you need depends on what you sell and where. AgeRail cannot decide this for you.
+Every AgeRail account includes 1,000 free live checks each month, plus free test checks in test mode. There is no monthly subscription or contract. If you need more than 1,000 live checks in a month, you top up prepaid credits starting from €10 (from €0.05 per completed check). Current pricing, optional extra-step rates and volume pricing are listed at https://agerail.com/#pricing.
+
+= How is AgeRail different from a free age verification popup? =
+
+Most age gate plugins only show a yes/no button or date-of-birth form that visitors can click past in a second. AgeRail runs a real age check on AgeRail's own EU-hosted page and confirms the result back to your site before showing restricted pages or allowing checkout.
+
+= Where should the age gate sit: site entry or checkout? =
+
+At site entry, every visitor confirms their age before any page is shown. Choose this when the pages themselves are for adults only (18+ or 21+ content). At checkout, only shoppers who buy an age-restricted product confirm their age just before payment. Choose this when anyone may look and only buying is restricted, such as alcohol, wine, vape, tobacco, or cannabis sites. Which one you need depends on what you sell and where. AgeRail cannot decide this for you.
+
+= Can I set 16+, 18+, 21+, or different ages per product? =
+
+Yes. You can set any minimum age from 13 to 99 for your site, and set a different minimum age on individual WooCommerce products or product categories. When a cart holds items with different minimum ages, the checkout asks for the highest one.
+
+= Does it work with WooCommerce block checkout and classic checkout? =
+
+Yes. Checkout age verification works with both WooCommerce block checkout and classic checkout on WooCommerce 9.9 or newer.
 
 = What happens to fast-pay buttons? =
 
@@ -91,6 +123,9 @@ The plugin sends nothing about the visitor. AgeRail's terms of service: https://
 Please report a security problem privately to hello@agerail.com before you share it anywhere else.
 
 == Changelog ==
+
+= 1.0.2 =
+* Updated the directory title, tags, description, pricing details, FAQ and banners for age verification, age gate and age-restricted sites.
 
 = 1.0.1 =
 * Tested on WordPress 7.2 and WooCommerce 11.4. WordPress 7.2 gives signed-in users a new way to read posts and pages; with the check at site entry, it now asks for the age check too.

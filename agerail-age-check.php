@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:          AgeRail Age Check
- * Description:          Asks visitors to pass an AgeRail age check before they enter your site or buy age-restricted products.
- * Version:              1.0.1
+ * Plugin Name:          AgeRail Age Check - Age Verification & Age Gate
+ * Description:          Age verification & age gate for WordPress and WooCommerce. 1,000 free checks/month, no subscription. Check 18+/21+ at site entry or checkout.
+ * Version:              1.0.2
  * Requires at least:    6.7
  * Requires PHP:         7.4
  * Author:               AgeRail

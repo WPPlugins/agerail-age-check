@@ -1,5 +1,8 @@
 == Changelog ==
 
+= 1.0.2 =
+* Updated the directory title, tags, description, pricing details, FAQ and banners for age verification, age gate and age-restricted sites.
+
 = 1.0.1 =
 * Tested on WordPress 7.2 and WooCommerce 11.4. WordPress 7.2 gives signed-in users a new way to read posts and pages; with the check at site entry, it now asks for the age check too.
 

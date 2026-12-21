@@ -8,22 +8,20 @@ msgstr ""
 "Last-Translator: AgeRail <hello@agerail.com>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-18T16:48:14+00:00\n"
-"Project-Id-Version: AgeRail Age Check 1.0.1\n"
+"POT-Creation-Date: 2026-12-21T18:52:53+00:00\n"
+"Project-Id-Version: AgeRail Age Check 1.0.2\n"
 "Report-Msgid-Bugs-To: hello@agerail.com\n"
 "X-Domain: agerail-age-check\n"
 "X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
 #: agerail-age-check.php:3
-#: includes/class-agerail-age-check-admin.php:26
-#: includes/class-agerail-age-check-admin.php:270
-msgid "AgeRail Age Check"
+msgid "AgeRail Age Check - Age Verification & Age Gate"
 msgstr ""
 
 #. Description of the plugin
 #: agerail-age-check.php:4
-msgid "Asks visitors to pass an AgeRail age check before they enter your site or buy age-restricted products."
+msgid "Age verification & age gate for WordPress and WooCommerce. 1,000 free checks/month, no subscription. Check 18+/21+ at site entry or checkout."
 msgstr ""
 
 #. Author of the plugin
@@ -34,6 +32,11 @@ msgstr ""
 #. Author URI of the plugin
 #: agerail-age-check.php:9
 msgid "https://agerail.com"
+msgstr ""
+
+#: includes/class-agerail-age-check-admin.php:26
+#: includes/class-agerail-age-check-admin.php:270
+msgid "AgeRail Age Check"
 msgstr ""
 
 #: includes/class-agerail-age-check-admin.php:26
