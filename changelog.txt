@@ -1,0 +1,7 @@
+== Changelog ==
+
+= 1.0.1 =
+* Tested on WordPress 7.2 and WooCommerce 11.4. WordPress 7.2 gives signed-in users a new way to read posts and pages; with the check at site entry, it now asks for the age check too.
+
+= 1.0.0 =
+* First release: the age check at site entry or at checkout, Connect to AgeRail, test mode, order records, the fast-pay switch, and texts in English, German, Spanish and French.

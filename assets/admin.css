@@ -1,0 +1,175 @@
+/* WordPress draws a notice with a thick bar on one side; every box here has one even border. */
+.notice.agerail-age-check-notice {
+	border: 1px solid #c3c4c7;
+	box-shadow: none;
+}
+
+.agerail-age-check {
+	max-width: 760px;
+}
+
+.agerail-age-check-lead {
+	font-size: 14px;
+	margin: 4px 0 16px;
+}
+
+.agerail-age-check-step,
+.agerail-age-check-more {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 16px 18px;
+	margin: 0 0 12px;
+}
+
+.agerail-age-check-step h2 {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 15px;
+	margin: 0 0 6px;
+}
+
+.agerail-age-check-number {
+	display: inline-flex;
+	flex: none;
+	align-items: center;
+	justify-content: center;
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	background: #f0f0f1;
+	color: #1d2327;
+	font-size: 12px;
+}
+
+.agerail-age-check-number.is-done {
+	background: #00a32a;
+	color: #fff;
+}
+
+.agerail-age-check-choice {
+	display: block;
+	padding: 10px 12px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	margin: 8px 0;
+}
+
+.agerail-age-check-choice:has(> input:checked, > label > input:checked) {
+	border-color: #50575e;
+	box-shadow: 0 0 0 1px #50575e;
+}
+
+/* As WordPress's own radio control: the button centred beside its label, and a label that wraps
+   lines up under its own text, not under the button. */
+label.agerail-age-check-choice,
+.agerail-age-check-choice > label,
+.agerail-age-check-scope label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.agerail-age-check-step label > input[type="radio"] {
+	flex: none;
+	margin: 0;
+}
+
+.agerail-age-check-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin-top: 10px;
+}
+
+.agerail-age-check-note {
+	color: #646970;
+}
+
+.agerail-age-check details > summary {
+	cursor: pointer;
+}
+
+.agerail-age-check-more > summary {
+	font-size: 14px;
+	font-weight: 600;
+}
+
+.agerail-age-check-option {
+	margin: 14px 0 0;
+}
+
+.agerail-age-check-label {
+	display: block;
+	font-weight: 600;
+	margin-bottom: 4px;
+}
+
+fieldset.agerail-age-check-option {
+	border: 0;
+	padding: 0;
+	min-width: 0;
+}
+
+.agerail-age-check-page {
+	display: block;
+	line-height: 28px;
+}
+
+.agerail-age-check .submit {
+	margin-top: 12px;
+	padding: 0;
+}
+
+.agerail-age-check-scope {
+	margin: 6px 0 0 24px;
+}
+
+.agerail-age-check-scope label {
+	line-height: 28px;
+}
+
+.agerail-age-check-scope label:has(> input:disabled) {
+	color: #a7aaad;
+}
+
+.agerail-age-check-scope a {
+	margin-right: 12px;
+}
+
+/* Spaced as a paragraph, which could not hold Disconnect's question. */
+.agerail-age-check-connected {
+	margin: 1em 0;
+	line-height: 1.5;
+}
+
+/* A trigger is as wide as its label, not the whole line. */
+.agerail-age-check-confirm > summary {
+	display: inline-block;
+	list-style: none;
+}
+
+.agerail-age-check-confirm > summary::-webkit-details-marker {
+	display: none;
+}
+
+.agerail-age-check-confirm + .agerail-age-check-confirm {
+	margin-top: 8px;
+}
+
+.agerail-age-check-question {
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 4px 12px 12px;
+	margin-top: 8px;
+}
+
+/* WordPress lines a button up by its top, so "Not yet" sat higher than the button's label. */
+.agerail-age-check-question form {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+}

@@ -1,0 +1,558 @@
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: fr_FR\n"
+"Language-Team: AgeRail <hello@agerail.com>\n"
+"Last-Translator: AgeRail <hello@agerail.com>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: 2026-12-18T16:48:14+00:00\n"
+"POT-Creation-Date: 2026-12-04T08:41:44+00:00\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"Project-Id-Version: AgeRail Age Check 1.0.1\n"
+"Report-Msgid-Bugs-To: hello@agerail.com\n"
+"X-Domain: agerail-age-check\n"
+
+#. Plugin Name of the plugin
+#: agerail-age-check.php:3
+#: includes/class-agerail-age-check-admin.php:26
+#: includes/class-agerail-age-check-admin.php:270
+msgid "AgeRail Age Check"
+msgstr "AgeRail Age Check"
+
+#. Description of the plugin
+#: agerail-age-check.php:4
+msgid "Asks visitors to pass an AgeRail age check before they enter your site or buy age-restricted products."
+msgstr "Demande aux visiteurs de réussir un contrôle de l’âge AgeRail avant d’entrer sur votre site ou d’acheter des produits soumis à une limite d’âge."
+
+#. Author of the plugin
+#: agerail-age-check.php:8
+msgid "AgeRail"
+msgstr "AgeRail"
+
+#. Author URI of the plugin
+#: agerail-age-check.php:9
+msgid "https://agerail.com"
+msgstr "https://agerail.com"
+
+#: includes/class-agerail-age-check-admin.php:26
+#: includes/class-agerail-age-check-check.php:201
+#: includes/class-agerail-age-check-check.php:221
+#: includes/class-agerail-age-check-marks.php:97
+#: includes/class-agerail-age-check-marks.php:140
+msgid "Age check"
+msgstr "Contrôle de l’âge"
+
+#: includes/class-agerail-age-check-admin.php:34
+msgid "This site uses the AgeRail Age Check plugin to ask visitors to confirm their age, before they see the site or before they buy products that have a minimum age."
+msgstr "Ce site utilise l’extension AgeRail Age Check pour demander aux visiteurs de confirmer leur âge, avant de voir le site ou avant d’acheter des produits soumis à un âge minimum."
+
+#: includes/class-agerail-age-check-admin.php:35
+msgid "The age check takes place on AgeRail's own page. AgeRail then tells this site only whether you passed. AgeRail's privacy notice explains what AgeRail processes during the check: https://agerail.com/privacy"
+msgstr "Le contrôle de l’âge a lieu sur la page d’AgeRail. AgeRail indique ensuite à ce site uniquement si vous l’avez réussi. La politique de confidentialité d’AgeRail explique ce qu’AgeRail traite pendant le contrôle : https://agerail.com/privacy"
+
+#: includes/class-agerail-age-check-admin.php:36
+msgid "This site itself sends AgeRail nothing about you, only the minimum age and the addresses of this site that you come back to."
+msgstr "Ce site n’envoie à AgeRail rien qui vous concerne, seulement l’âge minimum et les adresses de ce site vers lesquelles vous revenez."
+
+#: includes/class-agerail-age-check-admin.php:37
+msgid "To remember the result, this site keeps a short record on its own server. It holds a scrambled form of a random reference linked to your browser, the check you started (AgeRail's reference to it while it is open, the minimum age and the page you were going to), whether you passed and until when, and the order that used the pass."
+msgstr "Pour mémoriser le résultat, ce site conserve un court enregistrement sur son propre serveur. Il contient une forme brouillée d’une référence aléatoire liée à votre navigateur, le contrôle que vous avez commencé (la référence d’AgeRail à ce contrôle tant qu’il est ouvert, l’âge minimum et la page que vous vouliez voir), si vous l’avez réussi et jusqu’à quand, ainsi que la commande qui a utilisé le contrôle réussi."
+
+#: includes/class-agerail-age-check-admin.php:38
+msgid "A record ends one hour after a check that was not passed, or when the pass ends. Records that have ended are deleted once a day."
+msgstr "Un enregistrement prend fin une heure après un contrôle non réussi, ou lorsque le contrôle réussi expire. Les enregistrements terminés sont supprimés une fois par jour."
+
+#: includes/class-agerail-age-check-admin.php:39
+msgid "If you buy products that have a minimum age, your order records whether you passed the age check. This stays with the order for as long as this site keeps the order, and is included when this site exports or erases the order's personal data."
+msgstr "Si vous achetez des produits soumis à un âge minimum, votre commande indique si vous avez réussi le contrôle de l’âge. Cette information reste avec la commande tant que ce site conserve la commande, et elle est incluse lorsque ce site exporte ou efface les données personnelles de la commande."
+
+#: includes/class-agerail-age-check-admin.php:40
+msgid "If this site asks every visitor to confirm their age and lets search engines read its pages, a visitor that says it is a search engine is checked by looking up the name registered for its internet address. The answer is kept for one day, with the address only in a scrambled form that cannot be turned back."
+msgstr "Si ce site demande à chaque visiteur de confirmer son âge et laisse les moteurs de recherche lire ses pages, un visiteur qui se présente comme un moteur de recherche est vérifié en consultant le nom enregistré pour son adresse internet. La réponse est conservée un jour, avec l’adresse uniquement sous une forme brouillée qui ne peut pas être inversée."
+
+#: includes/class-agerail-age-check-admin.php:41
+msgid "The plugin also keeps its settings, the keys that connect this site to AgeRail and a short error log on this site's server. None of these holds anything about you."
+msgstr "L’extension conserve aussi ses réglages, les clés qui relient ce site à AgeRail et un court journal des erreurs sur le serveur de ce site. Rien de tout cela ne contient d’information vous concernant."
+
+#: includes/class-agerail-age-check-admin.php:42
+msgid "Cookie: agerail_age_check. This site sets it when you start an age check, if it remembers a passed check. It holds the random reference above and ends after the time this site remembers a passed check."
+msgstr "Cookie : agerail_age_check. Ce site le dépose lorsque vous commencez un contrôle de l’âge, s’il mémorise un contrôle réussi. Il contient la référence aléatoire mentionnée plus haut et expire après la durée pendant laquelle ce site mémorise un contrôle réussi."
+
+#: includes/class-agerail-age-check-admin.php:57
+#: includes/class-agerail-age-check-admin.php:190
+msgid "Set up"
+msgstr "Configurer"
+
+#: includes/class-agerail-age-check-admin.php:188
+msgid "The age check is not set up yet."
+msgstr "Le contrôle de l’âge n’est pas encore configuré."
+
+#: includes/class-agerail-age-check-admin.php:194
+msgid "The age check is in test mode. Your visitors are not being checked."
+msgstr "Le contrôle de l’âge est en mode test. Vos visiteurs ne sont pas contrôlés."
+
+#: includes/class-agerail-age-check-admin.php:200
+msgid "AgeRail did not accept this site's connection, so nobody can pass the age check."
+msgstr "AgeRail n’a pas accepté la connexion de ce site, donc personne ne peut réussir le contrôle de l’âge."
+
+#: includes/class-agerail-age-check-admin.php:201
+msgid "Connect again"
+msgstr "Reconnecter"
+
+#: includes/class-agerail-age-check-admin.php:205
+msgid "Your AgeRail checks are used up, so nobody can pass the age check. Top up your balance in your AgeRail account."
+msgstr "Vos vérifications AgeRail sont épuisées, donc personne ne peut réussir le contrôle de l’âge. Rechargez votre solde dans votre compte AgeRail."
+
+#: includes/class-agerail-age-check-admin.php:208
+msgid "Your site's address is not the one in your AgeRail account, so nobody can pass the age check. Change it under Settings in your AgeRail account."
+msgstr "L’adresse de votre site n’est pas celle de votre compte AgeRail, donc personne ne peut réussir le contrôle de l’âge. Modifiez-la dans Paramètres, dans votre compte AgeRail."
+
+#: includes/class-agerail-age-check-admin.php:211
+msgid "AgeRail could not be reached several times in the last hour, so some visitors could not pass the age check."
+msgstr "AgeRail a été injoignable plusieurs fois au cours de la dernière heure, donc certains visiteurs n’ont pas pu réussir le contrôle de l’âge."
+
+#: includes/class-agerail-age-check-admin.php:214
+msgid "All of today's test checks are used. Please try again later."
+msgstr "Toutes les vérifications de test d’aujourd’hui sont utilisées. Veuillez réessayer plus tard."
+
+#: includes/class-agerail-age-check-admin.php:220
+msgid "No product is marked as age-restricted, so no one is asked for an age check. Mark a product or a category, or choose All products."
+msgstr "Aucun produit n’est marqué comme soumis à une limite d’âge, donc personne n’est invité à passer le contrôle de l’âge. Marquez un produit ou une catégorie, ou choisissez « Tous les produits »."
+
+#: includes/class-agerail-age-check-admin.php:223
+msgid "The age check at checkout needs WooCommerce 9.9 or newer. Please update WooCommerce."
+msgstr "Le contrôle de l’âge au paiement nécessite WooCommerce 9.9 ou une version plus récente. Veuillez mettre à jour WooCommerce."
+
+#: includes/class-agerail-age-check-admin.php:271
+msgid "Visitors confirm their age before they see your site, or before they pay for age-restricted products."
+msgstr "Les visiteurs confirment leur âge avant de voir votre site, ou avant de payer des produits soumis à une limite d’âge."
+
+#: includes/class-agerail-age-check-admin.php:280
+msgid "Connect your site"
+msgstr "Connectez votre site"
+
+#: includes/class-agerail-age-check-admin.php:287
+msgid "Connected."
+msgstr "Connecté."
+
+#. translators: %s: the name of the AgeRail company this site is connected to.
+#: includes/class-agerail-age-check-admin.php:290
+#, php-format
+msgid "Connected to AgeRail as %s."
+msgstr "Connecté à AgeRail en tant que %s."
+
+#: includes/class-agerail-age-check-admin.php:294
+msgid "Disconnect"
+msgstr "Déconnecter"
+
+#: includes/class-agerail-age-check-admin.php:296
+msgid "Disconnect? Your visitors will no longer be checked, and the keys that connect this site to AgeRail will be revoked."
+msgstr "Déconnecter ? Vos visiteurs ne seront plus contrôlés et les clés qui relient ce site à AgeRail seront révoquées."
+
+#: includes/class-agerail-age-check-admin.php:297
+msgid "Disconnect? The keys that connect this site to AgeRail will be revoked, and you will need to connect again to use the age check."
+msgstr "Déconnecter ? Les clés qui relient ce site à AgeRail seront révoquées et vous devrez le reconnecter pour utiliser le contrôle de l’âge."
+
+#: includes/class-agerail-age-check-admin.php:303
+msgid "Sign in to AgeRail, or create a free account, and come straight back here."
+msgstr "Connectez-vous à AgeRail ou créez un compte gratuit, puis revenez directement ici."
+
+#: includes/class-agerail-age-check-admin.php:304
+msgid "Connect to AgeRail"
+msgstr "Connecter à AgeRail"
+
+#: includes/class-agerail-age-check-admin.php:309
+msgid "Choose where to check"
+msgstr "Choisissez où contrôler"
+
+#: includes/class-agerail-age-check-admin.php:313
+msgid "When someone enters my site"
+msgstr "Quand quelqu’un arrive sur mon site"
+
+#: includes/class-agerail-age-check-admin.php:319
+msgid "At checkout, for age-restricted products"
+msgstr "Au paiement, pour les produits soumis à une limite d’âge"
+
+#: includes/class-agerail-age-check-admin.php:322
+msgid "All products in my shop"
+msgstr "Tous les produits de ma boutique"
+
+#: includes/class-agerail-age-check-admin.php:323
+msgid "Only the products and categories I mark"
+msgstr "Seulement les produits et catégories que je marque"
+
+#: includes/class-agerail-age-check-admin.php:325
+msgid "Product categories"
+msgstr "Catégories de produits"
+
+#: includes/class-agerail-age-check-admin.php:326
+msgid "Products"
+msgstr "Produits"
+
+#: includes/class-agerail-age-check-admin.php:332
+#: includes/class-agerail-age-check-marks.php:108
+#: includes/class-agerail-age-check-marks.php:131
+#: includes/class-agerail-age-check-marks.php:144
+msgid "Minimum age"
+msgstr "Âge minimum"
+
+#: includes/class-agerail-age-check-admin.php:336
+msgid "Help me choose"
+msgstr "Aidez-moi à choisir"
+
+#: includes/class-agerail-age-check-admin.php:337
+msgid "At site entry, every visitor confirms their age before any page is shown. Choose this when the pages themselves are for adults only."
+msgstr "À l’entrée du site, chaque visiteur confirme son âge avant qu’une page ne s’affiche. Choisissez ceci si les pages elles-mêmes sont réservées aux adultes."
+
+#: includes/class-agerail-age-check-admin.php:338
+msgid "With site entry, your pages are built fresh for each visit and are not kept in a cache."
+msgstr "Avec le contrôle à l’entrée, vos pages sont créées à chaque visite et ne sont pas gardées en cache."
+
+#: includes/class-agerail-age-check-admin.php:339
+msgid "At checkout, only shoppers who buy an age-restricted product confirm their age, just before they pay. Choose this when anyone may look and only buying is restricted."
+msgstr "Au paiement, seuls les clients qui achètent un produit soumis à une limite d’âge confirment leur âge, juste avant de payer. Choisissez ceci si tout le monde peut regarder et que seul l’achat est limité."
+
+#: includes/class-agerail-age-check-admin.php:341
+msgid "Which one you need depends on what you sell and where. AgeRail cannot decide this for you."
+msgstr "Le bon choix dépend de ce que vous vendez et où. AgeRail ne peut pas le décider à votre place."
+
+#: includes/class-agerail-age-check-admin.php:342
+msgid "Read the guide"
+msgstr "Lire le guide"
+
+#: includes/class-agerail-age-check-admin.php:350
+msgid "Try it yourself"
+msgstr "Essayez vous-même"
+
+#: includes/class-agerail-age-check-admin.php:352
+msgid "Test mode is on. Only you and other managers of this site see the age check. Your visitors are not checked yet, and test checks are free."
+msgstr "Le mode test est activé. Seuls vous et les autres gestionnaires de ce site voient le contrôle de l’âge. Vos visiteurs ne sont pas encore contrôlés, et les vérifications de test sont gratuites."
+
+#: includes/class-agerail-age-check-admin.php:356
+msgid "Open my site"
+msgstr "Ouvrir mon site"
+
+#: includes/class-agerail-age-check-admin.php:358
+#: includes/class-agerail-age-check-admin.php:385
+msgid "Back to test mode"
+msgstr "Revenir au mode test"
+
+#: includes/class-agerail-age-check-admin.php:358
+#: includes/class-agerail-age-check-admin.php:385
+msgid "Back to test mode? Your visitors will not be checked until you go live again."
+msgstr "Revenir au mode test ? Vos visiteurs ne seront plus contrôlés tant que vous ne l’aurez pas réactivé pour tous."
+
+#. translators: %s: the date of the passed test check, for example 3 December 2026.
+#: includes/class-agerail-age-check-admin.php:364
+#, php-format
+msgid "You passed a test check on %s."
+msgstr "Vous avez réussi une vérification de test le %s."
+
+#: includes/class-agerail-age-check-admin.php:366
+msgid "No test check yet."
+msgstr "Pas encore de vérification de test."
+
+#: includes/class-agerail-age-check-admin.php:374
+msgid "Check again"
+msgstr "Vérifier à nouveau"
+
+#: includes/class-agerail-age-check-admin.php:382
+#: includes/class-agerail-age-check-admin.php:392
+#: includes/class-agerail-age-check-admin.php:402
+msgid "Go live"
+msgstr "Activer pour tous"
+
+#: includes/class-agerail-age-check-admin.php:384
+msgid "The age check is live."
+msgstr "Le contrôle de l’âge est actif pour tous."
+
+#: includes/class-agerail-age-check-admin.php:386
+msgid "Switch off"
+msgstr "Désactiver"
+
+#: includes/class-agerail-age-check-admin.php:386
+msgid "Switch off the age check? Visitors will not be asked for their age."
+msgstr "Désactiver le contrôle de l’âge ? Les visiteurs n’auront plus à confirmer leur âge."
+
+#: includes/class-agerail-age-check-admin.php:394
+msgid "Go live? From now on, every visitor must pass the age check before seeing your site. Each check uses your free checks or your AgeRail balance."
+msgstr "Activer pour tous ? À partir de maintenant, chaque visiteur doit réussir le contrôle de l’âge avant de voir votre site. Chaque vérification utilise vos vérifications gratuites ou votre solde AgeRail."
+
+#: includes/class-agerail-age-check-admin.php:395
+msgid "Go live? From now on, every shopper whose cart holds an age-restricted product must pass the age check before paying. Each check uses your free checks or your AgeRail balance."
+msgstr "Activer pour tous ? À partir de maintenant, chaque client dont le panier contient un produit soumis à une limite d’âge doit réussir le contrôle de l’âge avant de payer. Chaque vérification utilise vos vérifications gratuites ou votre solde AgeRail."
+
+#: includes/class-agerail-age-check-admin.php:411
+msgid "More options"
+msgstr "Plus d’options"
+
+#: includes/class-agerail-age-check-admin.php:414
+msgid "Remember a passed check"
+msgstr "Mémoriser une vérification réussie"
+
+#: includes/class-agerail-age-check-admin.php:418
+msgid "Ask at every order"
+msgstr "Demander à chaque commande"
+
+#: includes/class-agerail-age-check-admin.php:419
+msgid "For 1 hour"
+msgstr "Pendant 1 heure"
+
+#: includes/class-agerail-age-check-admin.php:420
+msgid "For 24 hours"
+msgstr "Pendant 24 heures"
+
+#: includes/class-agerail-age-check-admin.php:421
+msgid "For 48 hours"
+msgstr "Pendant 48 heures"
+
+#: includes/class-agerail-age-check-admin.php:431
+msgid "A person who passed is not asked again during this time. Every new check uses one of your checks."
+msgstr "Une personne qui a réussi n’est plus sollicitée pendant cette durée. Chaque nouvelle vérification utilise une de vos vérifications."
+
+#: includes/class-agerail-age-check-admin.php:433
+msgid "This sets one cookie in the visitor's browser. Add the line from the privacy guide to your cookie notice."
+msgstr "Cela dépose un cookie dans le navigateur du visiteur. Ajoutez la ligne du guide de confidentialité à votre avis sur les cookies."
+
+#: includes/class-agerail-age-check-admin.php:443
+msgid "Keep an error log"
+msgstr "Tenir un journal des erreurs"
+
+#: includes/class-agerail-age-check-admin.php:444
+msgid "Notes when a check could not start. It never holds anything about a visitor."
+msgstr "Note chaque vérification qui n’a pas pu démarrer. Il ne contient jamais rien sur un visiteur."
+
+#: includes/class-agerail-age-check-admin.php:449
+msgid "Copy report for support"
+msgstr "Copier le rapport pour l’assistance"
+
+#: includes/class-agerail-age-check-admin.php:450
+msgid "Copies details about your setup that help us find a problem. Paste them into your message to hello@agerail.com."
+msgstr "Copie des informations sur votre configuration qui nous aident à trouver un problème. Collez-les dans votre message à hello@agerail.com."
+
+#: includes/class-agerail-age-check-admin.php:454
+msgid "I have keys from AgeRail"
+msgstr "J’ai des clés d’AgeRail"
+
+#: includes/class-agerail-age-check-admin.php:455
+msgid "Only if AgeRail support gave you keys. The Connect button does this for you."
+msgstr "Uniquement si l’assistance AgeRail vous a donné des clés. Le bouton Connecter le fait pour vous."
+
+#: includes/class-agerail-age-check-admin.php:458
+msgid "Test key"
+msgstr "Clé de test"
+
+#: includes/class-agerail-age-check-admin.php:462
+msgid "Live key"
+msgstr "Clé réelle"
+
+#: includes/class-agerail-age-check-admin.php:476
+msgid "Pages anyone can open"
+msgstr "Pages que tout le monde peut ouvrir"
+
+#: includes/class-agerail-age-check-admin.php:477
+msgid "Your privacy policy and terms pages are always open. Pick more pages, for example your imprint."
+msgstr "Votre politique de confidentialité et vos conditions générales sont toujours ouvertes. Choisissez d’autres pages, par exemple vos mentions légales."
+
+#: includes/class-agerail-age-check-admin.php:485
+msgid "Search engines can read my pages"
+msgstr "Les moteurs de recherche peuvent lire mes pages"
+
+#: includes/class-agerail-age-check-admin.php:486
+msgid "Search engines we can confirm still read your pages, so people can find your site. Switch this off to show them the age check too. Your pages may then leave search results."
+msgstr "Les moteurs de recherche que nous pouvons confirmer lisent toujours vos pages, pour qu’on puisse trouver votre site. Désactivez cette option pour leur montrer aussi le contrôle de l’âge. Vos pages risquent alors de disparaître des résultats de recherche."
+
+#: includes/class-agerail-age-check-admin.php:494
+msgid "Fast-pay buttons"
+msgstr "Boutons de paiement express"
+
+#: includes/class-agerail-age-check-admin.php:496
+msgid "Hide other payment plugins' fast-pay buttons until the age check is passed"
+msgstr "Masquer les boutons de paiement express des autres extensions de paiement jusqu’à la réussite du contrôle de l’âge"
+
+#: includes/class-agerail-age-check-admin.php:497
+msgid "Works with the Stripe, WooPayments and PayPal Payments plugins. Without a passed age check, orders from these fast-pay buttons are refused before payment, whether this switch is on or off. Check your product, cart and checkout pages after you switch it on."
+msgstr "Fonctionne avec les extensions Stripe, WooPayments et PayPal Payments. Sans contrôle de l’âge réussi, les commandes passées avec ces boutons de paiement express sont refusées avant le paiement, que cette option soit activée ou non. Vérifiez vos pages produit, panier et paiement après l’activation."
+
+#. translators: %d: a number of orders.
+#: includes/class-agerail-age-check-admin.php:511
+#, php-format
+msgid "%d order with age-restricted products was placed without an age check in the last 30 days."
+msgid_plural "%d orders with age-restricted products were placed without an age check in the last 30 days."
+msgstr[0] "%d commande contenant des produits soumis à une limite d’âge a été passée sans contrôle de l’âge au cours des 30 derniers jours."
+msgstr[1] "%d commandes contenant des produits soumis à une limite d’âge ont été passées sans contrôle de l’âge au cours des 30 derniers jours."
+
+#: includes/class-agerail-age-check-admin.php:516
+msgid "Show these orders"
+msgstr "Afficher ces commandes"
+
+#: includes/class-agerail-age-check-admin.php:517
+msgid "Orders made outside the shop's checkout, such as by another tool, show as not checked. Subscription renewals show as checked when the first order passed the age check."
+msgstr "Les commandes passées en dehors du paiement de la boutique, par exemple par un autre outil, apparaissent comme non contrôlées. Les renouvellements d’abonnement apparaissent comme contrôlés lorsque la première commande a réussi le contrôle de l’âge."
+
+#: includes/class-agerail-age-check-admin.php:524
+msgid "Your changes are saved."
+msgstr "Vos modifications sont enregistrées."
+
+#: includes/class-agerail-age-check-admin.php:525
+msgid "AgeRail did not connect this site. Please try again in a few minutes."
+msgstr "AgeRail n’a pas connecté ce site. Veuillez réessayer dans quelques minutes."
+
+#: includes/class-agerail-age-check-admin.php:526
+msgid "A key was not saved because test keys go under Test key and live keys under Live key."
+msgstr "Une clé n’a pas été enregistrée, car les clés de test vont sous Clé de test et les clés réelles sous Clé réelle."
+
+#: includes/class-agerail-age-check-admin.php:527
+msgid "Choose which products need the age check, then save again."
+msgstr "Choisissez les produits soumis au contrôle de l’âge, puis enregistrez à nouveau."
+
+#: includes/class-agerail-age-check-admin.php:528
+msgid "Mark a product or a category first."
+msgstr "Marquez d’abord un produit ou une catégorie."
+
+#: includes/class-agerail-age-check-admin.php:529
+msgid "Pass a test check first."
+msgstr "Réussissez d’abord une vérification de test."
+
+#: includes/class-agerail-age-check-admin.php:536
+msgid "No cache is showing your pages without the age check."
+msgstr "Aucun cache n’affiche vos pages sans le contrôle de l’âge."
+
+#: includes/class-agerail-age-check-admin.php:537
+msgid "Your site's cache is showing pages without the age check. Clear the cache, then check again."
+msgstr "Le cache de votre site affiche des pages sans le contrôle de l’âge. Videz le cache, puis vérifiez à nouveau."
+
+#: includes/class-agerail-age-check-admin.php:538
+msgid "We could not check your site's cache. Once you are live, open your site in a private window and make sure the age check shows."
+msgstr "Nous n’avons pas pu vérifier le cache de votre site. Une fois le contrôle actif pour tous, ouvrez votre site dans une fenêtre privée et vérifiez que le contrôle de l’âge s’affiche."
+
+#: includes/class-agerail-age-check-admin.php:554
+msgid "Both of your site addresses under Settings, General must start with https before you can connect to AgeRail."
+msgstr "Les deux adresses de votre site dans Réglages, Général doivent commencer par https avant de pouvoir vous connecter à AgeRail."
+
+#: includes/class-agerail-age-check-admin.php:579
+msgid "Not yet"
+msgstr "Pas encore"
+
+#: includes/class-agerail-age-check-admin.php:602
+msgid "Done"
+msgstr "Terminé"
+
+#: includes/class-agerail-age-check-check.php:114
+msgid "Thank you. Your age is confirmed. You can complete your order."
+msgstr "Merci. Votre âge est confirmé. Vous pouvez finaliser votre commande."
+
+#. translators: %d: the minimum age, for example 18.
+#: includes/class-agerail-age-check-check.php:170
+#, php-format
+msgid "This site is for visitors aged %d or over. Please confirm your age to continue. It only takes a moment. You will leave this site briefly and come back."
+msgstr "Ce site est réservé aux visiteurs de %d ans ou plus. Veuillez confirmer votre âge pour continuer. Cela ne prend qu’un instant. Vous quitterez brièvement ce site, puis vous y reviendrez."
+
+#: includes/class-agerail-age-check-check.php:173
+msgid "Your cart holds age-restricted products. Before you pay, please confirm your age. It only takes a moment. You will leave the shop briefly and come back to your order."
+msgstr "Votre panier contient des produits soumis à une limite d’âge. Avant de payer, veuillez confirmer votre âge. Cela ne prend qu’un instant. Vous quitterez brièvement la boutique, puis vous reviendrez à votre commande."
+
+#: includes/class-agerail-age-check-check.php:174
+msgid "Check my age"
+msgstr "Vérifier mon âge"
+
+#: includes/class-agerail-age-check-check.php:177
+msgid "We could not confirm your age. You can try again."
+msgstr "Nous n’avons pas pu confirmer votre âge. Vous pouvez réessayer."
+
+#: includes/class-agerail-age-check-check.php:178
+#: includes/class-agerail-age-check-check.php:189
+msgid "Try again"
+msgstr "Réessayer"
+
+#: includes/class-agerail-age-check-check.php:181
+msgid "Your age check is not finished yet. If you are doing it on your phone, finish it there and press Continue."
+msgstr "Votre contrôle de l’âge n’est pas encore terminé. Si vous le faites sur votre téléphone, terminez-le là-bas, puis appuyez sur Continuer."
+
+#: includes/class-agerail-age-check-check.php:183
+msgid "Continue"
+msgstr "Continuer"
+
+#: includes/class-agerail-age-check-check.php:184
+msgid "Start again"
+msgstr "Recommencer"
+
+#: includes/class-agerail-age-check-check.php:188
+msgid "The age check is not available right now. Please try again in a few minutes."
+msgstr "Le contrôle de l’âge n’est pas disponible pour le moment. Veuillez réessayer dans quelques minutes."
+
+#: includes/class-agerail-age-check-check.php:193
+msgid "Back to cart"
+msgstr "Retour au panier"
+
+#: includes/class-agerail-age-check-checkout.php:116
+msgid "Please confirm your age before you pay. Go to your cart and order again."
+msgstr "Veuillez confirmer votre âge avant de payer. Allez dans votre panier et passez à nouveau commande."
+
+#. translators: %d: the minimum age, for example 18.
+#: includes/class-agerail-age-check-checkout.php:266
+#, php-format
+msgid "Age check: passed (%d+)"
+msgstr "Contrôle de l’âge : réussi (%d+)"
+
+#. translators: %d: the minimum age, for example 18.
+#: includes/class-agerail-age-check-checkout.php:268
+#, php-format
+msgid "Age check: passed in test mode (%d+)"
+msgstr "Contrôle de l’âge : réussi en mode test (%d+)"
+
+#. translators: %d: the minimum age, for example 18.
+#: includes/class-agerail-age-check-checkout.php:270
+#, php-format
+msgid "Age check: skipped, test mode (%d+)"
+msgstr "Contrôle de l’âge : ignoré, mode test (%d+)"
+
+#. translators: %d: the minimum age, for example 18.
+#: includes/class-agerail-age-check-checkout.php:272
+#, php-format
+msgid "Age check: not checked (%d+)"
+msgstr "Contrôle de l’âge : non contrôlé (%d+)"
+
+#. translators: 1: the minimum age, for example 18; 2: the number of the subscription's first order.
+#: includes/class-agerail-age-check-checkout.php:274
+#, php-format
+msgid "Age check: passed on the first order #%2$s (%1$d+)"
+msgstr "Contrôle de l’âge : réussi à la première commande #%2$s (%1$d+)"
+
+#: includes/class-agerail-age-check-checkout.php:285
+msgid "Please confirm your age before you place this order. Reload this page to start."
+msgstr "Veuillez confirmer votre âge avant de passer cette commande. Rechargez cette page pour commencer."
+
+#: includes/class-agerail-age-check-connect.php:23
+msgid "Only an administrator can change the age check."
+msgstr "Seul un administrateur peut modifier le contrôle de l’âge."
+
+#: includes/class-agerail-age-check-entry.php:433
+msgid "Pass the age check on this site first."
+msgstr "Réussissez d’abord le contrôle de l’âge sur ce site."
+
+#: includes/class-agerail-age-check-entry.php:567
+msgid "Privacy policy"
+msgstr "Politique de confidentialité"
+
+#: includes/class-agerail-age-check-entry.php:568
+msgid "Terms"
+msgstr "Conditions générales"
+
+#: includes/class-agerail-age-check-marks.php:99
+msgid "Same as its categories"
+msgstr "Comme ses catégories"
+
+#: includes/class-agerail-age-check-marks.php:100
+msgid "Always check"
+msgstr "Toujours contrôler"
+
+#: includes/class-agerail-age-check-marks.php:101
+msgid "Never check"
+msgstr "Ne jamais contrôler"
+
+#: includes/class-agerail-age-check-marks.php:128
+#: includes/class-agerail-age-check-marks.php:141
+msgid "Products in this category are age-restricted"
+msgstr "Les produits de cette catégorie sont soumis à une limite d’âge"
